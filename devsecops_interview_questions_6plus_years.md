@@ -542,7 +542,7 @@ I would establish a baseline and compare trends over time. The goal is to reduce
 ## 9. Senior-Level Practical and Project-Based Questions
 
 ### Q33. Explain a DevSecOps project you worked on.
-
+```
 **Sample answer — adapt this to your actual experience:**
 
 “In my cloud operations and DevOps work, I have been involved in infrastructure security remediation, cloud governance, automation, and vulnerability management.
@@ -556,9 +556,9 @@ For a CI/CD implementation, I would integrate secret scanning, SAST, SCA, IaC sc
 The objective is to detect security issues early, reduce manual effort, and prevent recurring misconfigurations.”
 
 **Important:** Present the pipeline implementation as your own experience only if you have actually implemented it. Otherwise, explain it as the approach you would implement.
-
+```
 ### Q34. Describe a security remediation you automated.
-
+```
 **Sample answer using a cloud security remediation scenario:**
 
 **Situation:** Security monitoring identified cloud resources that did not comply with organizational security standards.
@@ -575,7 +575,7 @@ The objective is to detect security issues early, reduce manual effort, and prev
 **Result:** The remediation improved compliance, reduced manual follow-up, and provided a repeatable process for handling similar findings.
 
 For a stronger interview answer, include your actual resource counts, time saved, and the specific automation you personally developed.
-
+```
 ### Q35. How would you design an end-to-end DevSecOps architecture for an Azure application?
 
 **Answer:**
