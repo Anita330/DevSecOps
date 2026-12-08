@@ -1,3 +1,4 @@
+---
 name: Enterprise cicd pipeline
 on:
   push:
@@ -7,7 +8,6 @@ on:
       - clients/**
       - server/**
       - ./github/workflows/qa-cicd.yml
-
 jobs:
   gitleaks-scan:
     name: gitleak scan
@@ -15,9 +15,8 @@ jobs:
     steps:
       - name: checkout source code
         uses: actions@checkout@v7
-
-     - name: Run Gitleaks Scan
-       run: |
+      - name: Run Gitleaks Scan
+        run: |
           docker run --rm \
             -v "${{github.workspace}}:/repo" \
             zricethezav/gitleaks:latest detect \
@@ -32,4 +31,3 @@ jobs:
           name: gitleak report
           path: gitleaks-report.json
           if-no-files-found: warn
-  
