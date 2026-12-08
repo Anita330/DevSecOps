@@ -7,7 +7,7 @@ on:
     paths:
       - clients/**
       - server/**
-      - ./github/workflows/qa-cicd.yml
+      - .github/workflows/qa-cicd.yml
 jobs:
   gitleaks-scan:
     name: gitleak scan
