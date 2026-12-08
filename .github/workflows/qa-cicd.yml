@@ -79,27 +79,27 @@ jobs:
           name: checkov-k8s-report
           path: checkov-k8s-report.json
           if-no-files-found: warn
- checkov-dockerfile:
-   name: Checkov Dockerfile Scan
-   runs-on: ubuntu-latest
-   needs: gitleaks-scan
-   steps:
-    - name: Checkout source code
-      uses: actions/checkout@v7
-    - name: Setup Python
-      uses: actions/setup-python@v7
-      with:
-        python-version: "3.11"
-    - name: Install Checkov
-      run: pip install checkov
-    - name: Run Checkov Dockerfile scan
-      run: |
-        checkov -d . \
+  checkov-dockerfile:
+    name: Checkov Dockerfile Scan
+    runs-on: ubuntu-latest
+    needs: gitleaks-scan
+    steps:
+      - name: Checkout source code
+        uses: actions/checkout@v7
+      - name: Setup Python
+        uses: actions/setup-python@v7
+        with:
+          python-version: "3.11"
+      - name: Install Checkov
+        run: pip install checkov
+      - name: Run Checkov Dockerfile scan
+        run: |
+          checkov -d . \
           --framework dockerfile \
           --output json > checkov-dockerfile-report.json || true
-    - name: Upload Checkov Dockerfile report
-      uses: actions/upload-artifact@v7
-      with:
-        name: checkov-dockerfile-report
-        path: checkov-dockerfile-report.json
-        if-no-files-found: warn
+      - name: Upload Checkov Dockerfile report
+        uses: actions/upload-artifact@v7
+        with:
+          name: checkov-dockerfile-report
+          path: checkov-dockerfile-report.json
+          if-no-files-found: warn
