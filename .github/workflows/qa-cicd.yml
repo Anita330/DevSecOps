@@ -79,11 +79,11 @@ jobs:
           name: checkov-k8s-report
           path: checkov-k8s-report.json
           if-no-files-found: warn
-checkov-dockerfile:
-  name: Checkov Dockerfile Scan
-  runs-on: ubuntu-latest
-  needs: gitleaks-scan
-  steps:
+ checkov-dockerfile:
+   name: Checkov Dockerfile Scan
+   runs-on: ubuntu-latest
+   needs: gitleaks-scan
+   steps:
     - name: Checkout source code
       uses: actions/checkout@v7
     - name: Setup Python
