@@ -134,14 +134,14 @@ jobs:
             --exit-code 0 > client-trivy-fs-report.txt    
   
       - name: Upload Client Trivy JSON report
-        uses: actions/upload-artifact@v4
+        uses: actions/upload-artifact@v7
         with:
           name: client-trivy-fs-json-report
           path: client-trivy-fs-report.json
           if-no-files-found: warn
 
       - name: Upload Client Trivy TABLE report
-        uses: actions/upload-artifact@v4
+        uses: actions/upload-artifact@v7
         with:
           name: client-trivy-fs-table-report
           path: client-trivy-fs-report.txt
@@ -154,7 +154,7 @@ jobs:
 
     steps:
       - name: Checkout source code
-        uses: actions/checkout@v4
+        uses: actions/checkout@v7
 
       - name: Install Trivy
         uses: aquasecurity/setup-trivy@v0.2.6
@@ -185,14 +185,14 @@ jobs:
             --exit-code 0 > server-trivy-fs-report.txt
 
       - name: Upload Server Trivy JSON report
-        uses: actions/upload-artifact@v4
+        uses: actions/upload-artifact@v7
         with:
           name: server-trivy-fs-json-report
           path: server-trivy-fs-report.json
           if-no-files-found: warn
 
       - name: Upload Server Trivy TABLE report
-        uses: actions/upload-artifact@v4
+        uses: actions/upload-artifact@v7
         with:
           name: server-trivy-fs-table-report
           path: server-trivy-fs-report.txt
