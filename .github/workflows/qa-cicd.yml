@@ -119,7 +119,7 @@ jobs:
           cache: true
       - name: Verify Trivy Installation
         run: |
-          trivy fs ./client \
+          trivy fs ./3-Tier-User-Platform-Project-main/3-Tier-User-Platform-Project-main/client \
             --format json \
             --output client-trivy-fs-report.json \
             --severity HIGH,CRITICAL \
@@ -127,7 +127,7 @@ jobs:
             --exit-code 0
       - name: Run Trivy FS scan on client (TABLE)
         run: |
-          trivy fs ./client \
+          trivy fs ./3-Tier-User-Platform-Project-main/3-Tier-User-Platform-Project-main/client \
             --format table \
             --severity HIGH,CRITICAL \
             --ignore-unfixed \
@@ -169,7 +169,7 @@ jobs:
 
       - name: Run Trivy FS scan on server (JSON)
         run: |
-          trivy fs ./server \
+          trivy fs ./3-Tier-User-Platform-Project-main/3-Tier-User-Platform-Project-main/server \
             --format json \
             --output server-trivy-fs-report.json \
             --severity HIGH,CRITICAL \
@@ -178,7 +178,7 @@ jobs:
 
       - name: Run Trivy FS scan on server (TABLE)
         run: |
-          trivy fs ./server \
+          trivy fs ./3-Tier-User-Platform-Project-main/3-Tier-User-Platform-Project-main/server \
             --format table \
             --severity HIGH,CRITICAL \
             --ignore-unfixed \
