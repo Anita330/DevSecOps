@@ -14,7 +14,7 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - name: checkout source code
-        uses: actions/checkout@v4
+        uses: actions/checkout@v7
       - name: Run Gitleaks Scan
         run: |
           docker run --rm \
@@ -26,7 +26,7 @@ jobs:
             --redact \
             --exit-code=0
       - name: Upload gitleak report
-        uses: actions/upload-artifact@v4
+        uses: actions/upload-artifact@v7
         with:
           name: gitleak report
           path: gitleaks-report.json
