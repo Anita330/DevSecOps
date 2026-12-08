@@ -5,8 +5,8 @@ on:
     branches:
       - qa
     paths:
-      - 3-Tier-User-Platform-Project-main/3-Tier-User-Platform-Project-main/clients/**
-      - 3-Tier-User-Platform-Project-main/3-Tier-User-Platform-Project-main/server/**
+      - ./3-Tier-User-Platform-Project-main/3-Tier-User-Platform-Project-main/clients/**
+      - ./3-Tier-User-Platform-Project-main/3-Tier-User-Platform-Project-main/server/**
       - .github/workflows/qa-cicd.yml
 jobs:
   gitleaks-scan:
