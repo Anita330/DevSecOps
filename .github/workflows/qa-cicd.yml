@@ -220,7 +220,7 @@ jobs:
         with:
           node-version: 18
           cache: npm
-          cache-dependency-path: client/package-lock.json
+          cache-dependency-path: ./3-Tier-User-Platform-Project-main/3-Tier-User-Platform-Project-main/client/package-lock.json
 
       - name: Install client dependencies
         run: npm ci
@@ -251,7 +251,7 @@ jobs:
         with:
           node-version: 18
           cache: npm
-          cache-dependency-path: server/package-lock.json
+          cache-dependency-path: ./3-Tier-User-Platform-Project-main/3-Tier-User-Platform-Project-main/server/package-lock.json
 
       - name: Install server dependencies
         run: npm ci
