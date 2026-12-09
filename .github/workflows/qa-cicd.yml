@@ -209,7 +209,7 @@ jobs:
 
     defaults:
       run:
-        working-directory: client
+        working-directory: ./3-Tier-User-Platform-Project-main/3-Tier-User-Platform-Project-main/client
 
     steps:
       - name: Checkout source code
@@ -240,7 +240,7 @@ jobs:
 
     defaults:
       run:
-        working-directory: server
+        working-directory: ./3-Tier-User-Platform-Project-main/3-Tier-User-Platform-Project-main/server
 
     steps:
       - name: Checkout source code
