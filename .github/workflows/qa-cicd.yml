@@ -363,7 +363,7 @@ jobs:
 
   client-build:
     name: Client Build
-    runs-on: ubuntu-latest
+    runs-on: self-hosted
     needs: client-test
 
     defaults:
