@@ -315,7 +315,7 @@ jobs:
         continue-on-error: true
   sonarqube:
      name: SonarQube Analysis & Quality Gate Check
-     runs-on: ubuntu-latest
+     runs-on: self-hosted
      needs:
       - server-test
       - client-test
