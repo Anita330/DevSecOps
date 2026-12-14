@@ -422,6 +422,8 @@ jobs:
       - name: Build
         uses: docker/build-push-action@v7
         with:
+          context: ./3-Tier-User-Platform-Project-main/3-Tier-User-Platform-Project-main
+          file: ./3-Tier-User-Platform-Project-main/3-Tier-User-Platform-Project-main/Dockerfile
           load: true
           push: false
           tags: |
