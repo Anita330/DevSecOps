@@ -5,7 +5,7 @@ on:
     branches:
       - qa
     paths:
-      - ./3-Tier-User-Platform-Project-main/3-Tier-User-Platform-Project-main/clients/**
+      - ./3-Tier-User-Platform-Project-main/3-Tier-User-Platform-Project-main/client/**
       - ./3-Tier-User-Platform-Project-main/3-Tier-User-Platform-Project-main/server/**
       - .github/workflows/qa-cicd.yml
 jobs:
@@ -353,7 +353,7 @@ jobs:
           find "$GITHUB_WORKSPACE" -name sonar-project.properties -print
       # Run SonarQube analysis
       - name: SonarQube Scan
-        uses: SonarSource/sonarqube-scan-action@v6
+        uses: SonarSource/sonarqube-scan-action@v7
         with:
           projectBaseDir: 3-Tier-User-Platform-Project-main/3-Tier-User-Platform-Project-main
         env:
