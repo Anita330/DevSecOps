@@ -436,7 +436,7 @@ jobs:
           context: ./3-Tier-User-Platform-Project-main/3-Tier-User-Platform-Project-main
           file: ./3-Tier-User-Platform-Project-main/3-Tier-User-Platform-Project-main/Dockerfile
           load: true
-          push: false
+          push: true
           tags: |
             anitakar028/nodejs-app:${{ github.sha }}
             anitakar028/nodejs-app:latest
