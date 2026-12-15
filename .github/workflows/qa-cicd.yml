@@ -430,11 +430,11 @@ jobs:
       - name: Set up Docker Buildx
         uses: docker/setup-buildx-action@v4
 
-      - name: Build
+      - name: Build docker Image
         uses: docker/build-push-action@v7
         with:
-          context: ./
-          file: ./Dockerfile
+          context: ./3-Tier-User-Platform-Project-main/3-Tier-User-Platform-Project-main
+          file: ./3-Tier-User-Platform-Project-main/3-Tier-User-Platform-Project-main/Dockerfile
           load: true
           push: false
           tags: |
