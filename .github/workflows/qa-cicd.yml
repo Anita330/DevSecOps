@@ -415,6 +415,7 @@ jobs:
     name: Docker Build & Push
     needs:
       - client-build
+      - sonarqube
     runs-on: self-hosted
 
     steps:
@@ -436,6 +437,7 @@ jobs:
           context: ./3-Tier-User-Platform-Project-main/3-Tier-User-Platform-Project-main
           file: ./3-Tier-User-Platform-Project-main/3-Tier-User-Platform-Project-main/Dockerfile
           load: true
+          push: false
           tags: |
             anitakar028/nodejs-app:${{ github.sha }}
             anitakar028/nodejs-app:latest
@@ -501,6 +503,8 @@ jobs:
       - name: Push
         uses: docker/build-push-action@v7
         with:
+          context: ./3-Tier-User-Platform-Project-main/3-Tier-User-Platform-Project-main
+          file: ./3-Tier-User-Platform-Project-main/3-Tier-User-Platform-Project-main/Dockerfile
           push: true
           tags: |
             anitakar028/nodejs-app:${{ github.sha }}
