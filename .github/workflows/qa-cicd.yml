@@ -353,8 +353,9 @@ jobs:
           find "$GITHUB_WORKSPACE" -name sonar-project.properties -print
       # Run SonarQube analysis
       - name: SonarQube Scan
-        uses: SonarSource/sonarqube-scan-action@v7
+        uses: SonarSource/sonarqube-scan-action@v8.5.1
         with:
+          scannerVersion: 8.5.0.16571
           projectBaseDir: 3-Tier-User-Platform-Project-main/3-Tier-User-Platform-Project-main
         env:
           SONAR_TOKEN: ${{ secrets.SONAR_TOKEN }}
